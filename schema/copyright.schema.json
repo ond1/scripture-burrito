@@ -46,7 +46,8 @@
                         "maxLength": 500
                     },
                     "lang": {
-                        "$ref": "common.schema.json#/definitions/languageTag"
+                        "$ref": "common.schema.json#/definitions/languageTag",
+                        "description": "In Common Definitions see: languageTag"
                     },
                     "mimetype": {
                         "$ref": "common.schema.json#/definitions/mimeType"

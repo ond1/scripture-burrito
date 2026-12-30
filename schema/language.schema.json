@@ -8,6 +8,7 @@
     "properties": {
         "tag": {
             "$ref": "common.schema.json#/definitions/languageTag",
+            "description": "In Common Definitions see: languageTag",
             "examples": ["hi", "es-419"]
         },
         "name": {
